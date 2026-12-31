@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:41:23+00:00",
+ "generatedAt": "2026-12-31T16:54:01+00:00",
  "seasonRange": [
   2002,
   2027
@@ -10,7 +10,7 @@
   "seasons": 26,
   "games": 933,
   "playerSeasonStats": 347,
-  "playerGameStats": 921
+  "playerGameStats": 931
  },
  "http": {
   "liveRequests": 88,
